@@ -1,4 +1,4 @@
-Before running anything, create a next.config.js environment variable file.
+Before running anything, create a next.config.js environment variable file at the root of the frontend folder.
 
 As of 2021/09/15 These are the variables to keep track of:
 ***
