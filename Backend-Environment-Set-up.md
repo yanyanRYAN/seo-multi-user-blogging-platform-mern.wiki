@@ -1,4 +1,4 @@
-# Backend Environment Set up
+
 Before running anything you will need to create a .env file in the root of the backend 
 
 As of 2021/09/15 these are the Environment Variables to setup:
